@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Машины по местам</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><h1 id="title"></h1><span id="demo" hidden>Демо: машины и номера выдуманы</span><time id="now"></time></header>
+<main>
+  <section class="wide"><h2>Заезды</h2><table><thead><tr><th>Номер</th><th>Приехала</th><th>Уехала</th><th>Который раз</th><th>Где была</th></tr></thead><tbody id="trips"></tbody></table></section>
+  <section><h2>План</h2><svg id="plan" viewBox="0 0 100 98" role="img" aria-label="Места и машины на них"></svg></section>
+  <section><h2>Новые машины</h2><div id="new"></div><h2>В работе</h2><div id="active"></div></section>
+  <section><h2>Перемещения</h2><table><thead><tr><th>Машина</th><th>Место</th><th>Встала</th><th>Уехала</th></tr></thead><tbody id="moves"></tbody></table></section>
+  <section><h2>RemOnline</h2><ul id="outbox"></ul></section>
+</main>
+<dialog id="card"><form id="form">
+  <h2>Карточка машины</h2><p id="hint"></p>
+  <label>Номер<input name="plate"></label><label>Цвет<input name="color"></label>
+  <label>Марка<input name="make"></label><label>Модель<input name="model"></label>
+  <label>Клиент<input name="client"></label><label>Телефон<input name="phone" type="tel"></label>
+  <label>Мастер<input name="master"></label><label>ID заказа в RemOnline<input name="order_id" inputmode="numeric"></label>
+  <p id="error" role="alert"></p>
+  <div class="row"><button type="submit">Сохранить</button><button type="button" id="close" class="plain">Отмена</button></div>
+</form></dialog>
+<script src="/app.js"></script>
+</body></html>

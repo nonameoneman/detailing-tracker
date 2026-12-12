@@ -1,0 +1,173 @@
+{
+  "title": "Ceramic Pro, ТРЦ «Томми Молл»",
+  "nvr_url": "http://ADDRESS-OF-NVR",
+  "model": "models/yolox_m.onnx",
+  "db": "tracker.db",
+  "every_s": 20,
+  "link_window_s": 900,
+  "timing": {
+    "park_s": 60,
+    "leave_s": 60
+  },
+  "remonline": {
+    "branch_id": 0,
+    "inquiry_type_id": 0
+  },
+  "places": [
+    {
+      "id": "handover",
+      "name": "Выдача",
+      "stage": "Осмотр и выдача",
+      "rect": [28.6, 4.5, 7.5, 16.5]
+    },
+    {
+      "id": "clean1",
+      "name": "Химчистка 1",
+      "stage": "Химчистка",
+      "rect": [41.8, 4.5, 15.8, 7.1]
+    },
+    {
+      "id": "clean2",
+      "name": "Химчистка 2",
+      "stage": "Химчистка",
+      "rect": [41.8, 14.2, 15.8, 7.1]
+    },
+    {
+      "id": "clean3",
+      "name": "Химчистка 3",
+      "stage": "Химчистка",
+      "rect": [60.9, 4.5, 15.8, 7.1]
+    },
+    {
+      "id": "clean4",
+      "name": "Химчистка 4",
+      "stage": "Химчистка",
+      "rect": [60.9, 14.2, 15.8, 7.1]
+    },
+    {
+      "id": "polish",
+      "name": "Полировка",
+      "stage": "Полировка",
+      "rect": [4.7, 6.0, 17.2, 7.1]
+    },
+    {
+      "id": "wrap1",
+      "name": "Оклейка 1",
+      "stage": "Оклейка плёнкой",
+      "rect": [4.7, 30.0, 18.8, 7.9]
+    },
+    {
+      "id": "wrap2",
+      "name": "Оклейка 2",
+      "stage": "Оклейка плёнкой",
+      "rect": [4.7, 42.9, 18.8, 7.5]
+    },
+    {
+      "id": "wash",
+      "name": "Мойка",
+      "stage": "Мойка",
+      "rect": [85.6, 6.0, 7.5, 16.5]
+    }
+  ],
+  "cameras": {
+    "Vydacha1": {
+      "channel": null,
+      "zones": {
+        "clean1": [0, 22, 51, 98]
+      }
+    },
+    "Vydacha2": {
+      "channel": null,
+      "zones": {
+        "clean1": [43, 7, 69, 27],
+        "clean3": [66, 6, 76, 18],
+        "clean4": [77, 11, 94, 30]
+      }
+    },
+    "Vydacha3": {
+      "channel": null,
+      "zones": {
+        "clean1": [52, 7, 98, 48]
+      }
+    },
+    "Hymchistka1": {
+      "channel": null,
+      "zones": {
+        "clean1": [0, 26, 45, 98],
+        "clean3": [26, 1, 45, 34],
+        "clean4": [55, 1, 76, 37]
+      }
+    },
+    "Hymchistka2": {
+      "channel": null,
+      "zones": {
+        "clean1": [0, 13, 39, 60],
+        "clean3": [38, 9, 64, 32],
+        "clean4": [62, 20, 88, 52]
+      }
+    },
+    "Hymchistka3": {
+      "channel": null,
+      "zones": {
+        "clean4": [8, 1, 66, 69]
+      }
+    },
+    "Hymchistka4": {
+      "channel": null,
+      "zones": {
+        "clean1": [76, 8, 90, 31],
+        "clean3": [41, 10, 85, 67],
+        "clean4": [21, 8, 51, 43]
+      }
+    },
+    "Polirovka1": {
+      "channel": null,
+      "zones": {
+        "polish": [20, 3, 72, 73]
+      }
+    },
+    "Polirovka2": {
+      "channel": null,
+      "zones": {
+        "polish": [18, 4, 71, 82]
+      }
+    },
+    "Okleyka1": {
+      "channel": null,
+      "zones": {
+        "wrap1": [37, 10, 89, 80],
+        "wrap2": [18, 2, 56, 39]
+      }
+    },
+    "Okleyka2": {
+      "channel": null,
+      "zones": {
+        "wrap2": [9, 4, 80, 90]
+      }
+    },
+    "Okleyka3": {
+      "channel": null,
+      "zones": {
+        "wrap1": [20, 0, 56, 34],
+        "wrap2": [59, 9, 94, 76]
+      }
+    },
+    "Okleyka4": {
+      "channel": null,
+      "zones": {
+        "wrap1": [14, 6, 52, 63],
+        "wrap2": [45, 2, 77, 33]
+      }
+    },
+    "Moyka": {
+      "channel": null,
+      "zones": {
+        "wash": [22, 9, 68, 84]
+      }
+    },
+    "Parking": {
+      "channel": null,
+      "zones": {}
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Демо и тесты работают без этих пакетов, на чистом Python 3.11+.
+# Нужны только для распознавания по камерам (python -m tracker --config config.json).
+numpy
+opencv-python-headless
+onnxruntime
+fast-alpr

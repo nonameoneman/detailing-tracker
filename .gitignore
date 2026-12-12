@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+.env
+config.json
+models/
+photos/
+data/
+*.mp4
+*.jpg
+*.jpeg
+*.png

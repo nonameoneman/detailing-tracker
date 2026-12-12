@@ -1,0 +1,25 @@
+{
+  "title": "Детейлинг (пример)",
+  "nvr_url": "http://192.0.2.10",
+  "model": "models/yolox_m.onnx",
+  "db": "tracker.db",
+  "every_s": 20,
+  "link_window_s": 900,
+  "timing": {"park_s": 60, "leave_s": 60},
+  "remonline": {"branch_id": 0, "inquiry_type_id": 0},
+  "places": [
+    {"id": "handover", "name": "Выдача", "stage": "Осмотр и выдача", "rect": [27, 6, 12, 40]},
+    {"id": "clean1", "name": "Химчистка 1", "stage": "Химчистка", "rect": [43, 6, 18, 18]},
+    {"id": "clean2", "name": "Химчистка 2", "stage": "Химчистка", "rect": [43, 28, 18, 18]},
+    {"id": "clean3", "name": "Химчистка 3", "stage": "Химчистка", "rect": [64, 6, 18, 18]},
+    {"id": "clean4", "name": "Химчистка 4", "stage": "Химчистка", "rect": [64, 28, 18, 18]},
+    {"id": "polish", "name": "Полировка", "stage": "Полировка", "rect": [3, 6, 20, 18]},
+    {"id": "wrap1", "name": "Оклейка 1", "stage": "Оклейка плёнкой", "rect": [3, 54, 20, 18]},
+    {"id": "wrap2", "name": "Оклейка 2", "stage": "Оклейка плёнкой", "rect": [3, 76, 20, 18]},
+    {"id": "wash", "name": "Мойка", "stage": "Мойка", "rect": [86, 6, 11, 40]}
+  ],
+  "cameras": {
+    "Hall": {"channel": 1, "zones": {"handover": [0, 22, 50, 98], "clean1": [52, 5, 80, 45]}},
+    "Wash": {"channel": 2, "zones": {"wash": [20, 10, 85, 95]}}
+  }
+}

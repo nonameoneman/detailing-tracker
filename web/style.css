@@ -1,0 +1,23 @@
+:root{--ink:#1c2326;--soft:#5d686d;--line:#d5dbdd;--bg:#f3f5f5;--busy:#d7e8df;--new:#ffe3a8;--go:#17624a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;padding:14px 20px;background:#fff;border-bottom:1px solid var(--line)}
+h1{font-size:20px;margin:0}h2{font-size:16px;margin:0 0 8px}time{margin-left:auto;font-variant-numeric:tabular-nums}
+#demo{background:var(--new);padding:2px 8px}
+main{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;padding:20px;max-width:1500px;margin:auto}
+section{min-width:0}.wide{grid-column:1/-1;overflow-x:auto}.wide td{vertical-align:top}.route{min-width:230px}
+svg{width:100%;background:#fff;border:1px solid var(--line)}
+svg rect{fill:#fff;stroke:#8b979c;stroke-width:.3}svg .busy{fill:var(--busy)}svg .new{fill:var(--new)}
+svg text{font-size:2px;fill:var(--soft)}svg .plate{font-size:2.3px;font-weight:700;fill:var(--ink)}
+.item{background:#fff;border:1px solid var(--line);padding:12px;margin-bottom:10px}.item.new{background:#fff8e8;border-color:#e2bb62}
+.item p{margin:2px 0 8px}#active,#new{margin-bottom:22px}.row{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;min-height:44px;padding:6px 14px;border:1px solid var(--go);background:var(--go);color:#fff;cursor:pointer}
+button.plain{background:#fff;color:var(--go)}button:focus-visible,input:focus-visible{outline:3px solid #e2a21f;outline-offset:1px}
+table{width:100%;border-collapse:collapse;background:#fff}td,th{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--soft);font-weight:500}.soft{color:var(--soft)}ul{margin:0;padding:0;list-style:none}li{padding:6px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-size:14px}
+dialog{border:0;padding:20px;width:min(560px,94vw)}dialog::backdrop{background:#0008}
+form{display:grid;grid-template-columns:1fr 1fr;gap:10px}form>:is(h2,p,.row){grid-column:1/-1;margin:0}
+label{font-size:14px;color:var(--soft)}input{display:block;width:100%;font:inherit;color:var(--ink);min-height:44px;padding:6px 10px;border:1px solid #8b979c}
+#error{color:#a32020}
+.board{font-size:clamp(20px,3vw,44px)}.board h1,.board time{font-size:.8em}.board td{padding:.5em .6em}.board td:first-child{font-weight:700}
+@media(max-width:800px){main{grid-template-columns:minmax(0,1fr);padding:12px}svg text{font-size:2.6px}svg .plate{font-size:2.9px}}
